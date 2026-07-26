@@ -75,7 +75,7 @@ export default function LandingPage() {
 
       {/* Footer */}
       <footer className="text-center pb-6 text-sm text-base-content/60">
-        Made with ❤️ by <span className="font-semibold">Aditya Verma</span>
+        Made with ❤️ by <span className="font-semibold">Utkarsh Mishra</span>
       </footer>
 
     </main>
